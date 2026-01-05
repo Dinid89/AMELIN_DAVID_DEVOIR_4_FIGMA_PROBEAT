@@ -1,6 +1,6 @@
 Bonjour
 
-Voici le devoir 4 avec Figma pour PROBEAT
+Voici le devoir 4 avec Figma pour PROBEATS
 
 Merci
 
